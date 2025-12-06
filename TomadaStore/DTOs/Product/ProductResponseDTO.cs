@@ -1,0 +1,26 @@
+﻿using MongoDB.Bson;
+using MongoDB.Bson.Serialization.Attributes;
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Text.Json.Serialization;
+using TomadaStore.Models.DTOs.Category;
+using TomadaStore.Models.Models;
+
+namespace TomadaStore.Models.DTOs._Product
+{
+    public class ProductResponseDTO
+    {
+        [BsonId]
+        [BsonRepresentation(BsonType.ObjectId)]
+        public ObjectId Id { get; init; }
+        [BsonElement("name")]
+        public string Name { get; init; }
+        [BsonElement("description")]
+        public string Description { get; init; }
+        [BsonElement("price")]
+        public decimal Price { get; init; }
+        [BsonElement("category")]
+        public CategoryResponseDTO Category { get; init; }
+    }
+}

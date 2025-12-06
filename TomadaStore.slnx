@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TomadaStore.CustomerAPI/TomadaStore.CustomerAPI.csproj" />
+  <Project Path="TomadaStore.ProductAPI/TomadaStore.ProductAPI.csproj" />
+  <Project Path="TomadaStore.SaleApi/TomadaStore.SaleApi.csproj" />
+  <Project Path="TomadaStore/TomadaStore.Models.csproj" />
+</Solution>

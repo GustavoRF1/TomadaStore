@@ -1,0 +1,6 @@
+@TomadaStore.SaleApi_HostAddress = http://localhost:5076
+
+GET {{TomadaStore.SaleApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
